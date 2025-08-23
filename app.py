@@ -7,6 +7,7 @@ import math
 import sqlite3
 from datetime import datetime, timedelta
 from typing import List, Dict, Any
+import nltk
 
 import streamlit as st
 import pandas as pd
