@@ -14,6 +14,14 @@ import pandas as pd
 from nltk.sentiment.vader import SentimentIntensityAnalyzer
 import nltk
 
+import nltk
+
+# Download required resources if not already present
+nltk.download('punkt')
+nltk.download('stopwords')
+nltk.download('wordnet')
+
+
 # --- External APIs ---
 # X/Twitter v2 via tweepy
 try:
